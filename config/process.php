@@ -26,7 +26,7 @@ return [
         'user' => '',
         'group' => '',
         'reusePort' => false,
-        'eventLoop' => '',
+        'eventLoop' => '', // \Workerman\Events\Swow::class, //启用swow协程驱动
         'context' => [],
         'constructor' => [
             'requestClass' => Request::class,
