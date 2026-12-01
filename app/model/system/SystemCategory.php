@@ -35,9 +35,9 @@ class SystemCategory extends Base
 
     /**
      * 获取内容公用类别数据
-     * @param   string|array    $where     条件
-     * @param   int             $iskey     是否以主键作为索引（键）
-     * @param   string          $field     查询的字段(主键作为索引时只查询1个字段时为1维数组)
+     * @param   string|array  $where    条件
+     * @param   int           $iskey    是否以主键作为索引（键）
+     * @param   string          $field  查询的字段(主键作为索引时只查询1个字段时为1维数组)
      * @return  array
      */
     public static function catList(string|array $where = '', int $iskey = 0, string $field = '*')
@@ -49,8 +49,8 @@ class SystemCategory extends Base
 
     /**
      * 获取所有子类ID串
-     * @param  int   $catid   ID
-     * @return string
+     * @param   int  $catid  ID
+     * @return  string
      */
     public static function getChild(int $catid = 0)
     {
@@ -65,9 +65,9 @@ class SystemCategory extends Base
 
     /**
      * 类别添加
-     * @param  string   $type   标识
-     * @param  array    $d      数据
-     * @return array
+     * @param   string  $type  标识
+     * @param   array   $d     数据
+     * @return  array
      */
     public static function cadd(string $type = '', array $d = [])
     {
@@ -85,10 +85,10 @@ class SystemCategory extends Base
 
     /**
      * 类别编辑
-     * @param  string   $do     快编
-     * @param  string   $type   标识
-     * @param  array    $d      数据
-     * @return array
+     * @param   string  $do    快编
+     * @param   string  $type  标识
+     * @param   array   $d     数据
+     * @return  array
      */
     public static function cedit(string $do = '', string $type = '', array $d = [])
     {
@@ -143,9 +143,9 @@ class SystemCategory extends Base
 
     /**
      * 类别删除
-     * @param  string         $type    标识
-     * @param  string|array   $catid   类ID
-     * @return array
+     * @param   string        $type   标识
+     * @param   string|array  $catid  类ID
+     * @return  array
      */
     public static function cdel(string $type = '', string|array $catid = [])
     {
