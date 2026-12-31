@@ -3103,17 +3103,17 @@
         },
         {
             "name": "symfony/cache",
-            "version": "v7.4.27",
-            "version_normalized": "7.4.27.0",
+            "version": "v7.4.28",
+            "version_normalized": "7.4.28.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/cache.git",
-                "reference": "3c9eab0b094f9eb899272342fc7cef9be2593427"
+                "reference": "7f7388dd6bfd1a0720ab0d23a83574dffc1661e5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/cache/zipball/3c9eab0b094f9eb899272342fc7cef9be2593427",
-                "reference": "3c9eab0b094f9eb899272342fc7cef9be2593427",
+                "url": "https://api.github.com/repos/symfony/cache/zipball/7f7388dd6bfd1a0720ab0d23a83574dffc1661e5",
+                "reference": "7f7388dd6bfd1a0720ab0d23a83574dffc1661e5",
                 "shasum": ""
             },
             "require": {
@@ -3140,7 +3140,7 @@
             "require-dev": {
                 "cache/integration-tests": "^1.0.3",
                 "doctrine/dbal": "^3.6|^4",
-                "predis/predis": "^1.1|^2.0",
+                "predis/predis": "^1.1|^2.0|^3.0",
                 "psr/simple-cache": "^1.0|^2.0|^3.0",
                 "symfony/clock": "^6.4|^7.0|^8.0",
                 "symfony/config": "^6.4|^7.0|^8.0",
@@ -3150,7 +3150,7 @@
                 "symfony/messenger": "^6.4|^7.0|^8.0",
                 "symfony/var-dumper": "^6.4|^7.0|^8.0"
             },
-            "time": "2026-12-16T07:05:10+00:00",
+            "time": "2026-12-30T09:00:47+00:00",
             "type": "library",
             "installation-source": "dist",
             "autoload": {
@@ -3185,7 +3185,7 @@
                 "psr6"
             ],
             "support": {
-                "source": "https://github.com/symfony/cache/tree/v7.4.27"
+                "source": "https://github.com/symfony/cache/tree/v7.4.28"
             },
             "funding": [
                 {
@@ -3292,17 +3292,17 @@
         },
         {
             "name": "symfony/clock",
-            "version": "v7.4.21",
-            "version_normalized": "7.4.21.0",
+            "version": "v7.4.28",
+            "version_normalized": "7.4.28.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/clock.git",
-                "reference": "07437f612dca89c1894c1db04491002b1e798f03"
+                "reference": "7affa3edee44aea22594b46ddc530b490403e6f3"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/clock/zipball/07437f612dca89c1894c1db04491002b1e798f03",
-                "reference": "07437f612dca89c1894c1db04491002b1e798f03",
+                "url": "https://api.github.com/repos/symfony/clock/zipball/7affa3edee44aea22594b46ddc530b490403e6f3",
+                "reference": "7affa3edee44aea22594b46ddc530b490403e6f3",
                 "shasum": ""
             },
             "require": {
@@ -3313,7 +3313,7 @@
             "provide": {
                 "psr/clock-implementation": "1.0"
             },
-            "time": "2026-10-12T14:31:36+00:00",
+            "time": "2026-12-15T21:53:05+00:00",
             "type": "library",
             "installation-source": "dist",
             "autoload": {
@@ -3349,7 +3349,7 @@
                 "time"
             ],
             "support": {
-                "source": "https://github.com/symfony/clock/tree/v7.4.21"
+                "source": "https://github.com/symfony/clock/tree/v7.4.28"
             },
             "funding": [
                 {
@@ -3447,17 +3447,17 @@
         },
         {
             "name": "symfony/finder",
-            "version": "v7.4.27",
-            "version_normalized": "7.4.27.0",
+            "version": "v7.4.28",
+            "version_normalized": "7.4.28.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/finder.git",
-                "reference": "96a6702a7a52b7c6d90788eb601f3741bbc494f3"
+                "reference": "ca7f7db9baee40f61e357d58eab4355cf39c84b3"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/finder/zipball/96a6702a7a52b7c6d90788eb601f3741bbc494f3",
-                "reference": "96a6702a7a52b7c6d90788eb601f3741bbc494f3",
+                "url": "https://api.github.com/repos/symfony/finder/zipball/ca7f7db9baee40f61e357d58eab4355cf39c84b3",
+                "reference": "ca7f7db9baee40f61e357d58eab4355cf39c84b3",
                 "shasum": ""
             },
             "require": {
@@ -3466,7 +3466,7 @@
             "require-dev": {
                 "symfony/filesystem": "^6.4|^7.0|^8.0"
             },
-            "time": "2026-12-11T14:29:01+00:00",
+            "time": "2026-12-29T17:10:05+00:00",
             "type": "library",
             "installation-source": "dist",
             "autoload": {
@@ -3494,7 +3494,7 @@
             "description": "Finds files and directories via an intuitive fluent interface",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/finder/tree/v7.4.27"
+                "source": "https://github.com/symfony/finder/tree/v7.4.28"
             },
             "funding": [
                 {
@@ -3952,17 +3952,17 @@
         },
         {
             "name": "symfony/translation",
-            "version": "v7.4.27",
-            "version_normalized": "7.4.27.0",
+            "version": "v7.4.28",
+            "version_normalized": "7.4.28.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/translation.git",
-                "reference": "eb1d8e1e09af0885141e09032d7b252ba617d0cc"
+                "reference": "86fb81406cd056018614650ce7dcdfd6abd0c0de"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/translation/zipball/eb1d8e1e09af0885141e09032d7b252ba617d0cc",
-                "reference": "eb1d8e1e09af0885141e09032d7b252ba617d0cc",
+                "url": "https://api.github.com/repos/symfony/translation/zipball/86fb81406cd056018614650ce7dcdfd6abd0c0de",
+                "reference": "86fb81406cd056018614650ce7dcdfd6abd0c0de",
                 "shasum": ""
             },
             "require": {
@@ -4000,7 +4000,7 @@
                 "symfony/service-contracts": "^2.5|^3",
                 "symfony/yaml": "^6.4|^7.0|^8.0"
             },
-            "time": "2026-12-15T10:30:49+00:00",
+            "time": "2026-12-30T08:53:39+00:00",
             "type": "library",
             "installation-source": "dist",
             "autoload": {
@@ -4031,7 +4031,7 @@
             "description": "Provides tools to internationalize your application",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/translation/tree/v7.4.27"
+                "source": "https://github.com/symfony/translation/tree/v7.4.28"
             },
             "funding": [
                 {
